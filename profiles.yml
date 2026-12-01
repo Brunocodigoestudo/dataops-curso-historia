@@ -5,7 +5,7 @@ dataops_curso:
     dev:                         # desenvolvimento, no Codespace
       type: duckdb
       path: dataops.duckdb
-    ci:                          # o banco do CI, criado do zero em cada pull request
+    ci:                          # o banco dos testes no GitHub, criado do zero a cada execução
       type: duckdb
       path: ci.duckdb
     staging:                     # o ensaio antes da produção
