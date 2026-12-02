@@ -1,7 +1,11 @@
+# .sqlfluff: a configuração do sqlfluff, o conferente do SQL
 [sqlfluff]
+# O SQL do projeto é o do DuckDB
 dialect = duckdb
+# Entende o {{ ref(...) }} do dbt antes de conferir
 templater = dbt
 
 [sqlfluff:templater:dbt]
+# Onde ficam o dbt_project.yml e o profiles.yml: na raiz do projeto
 project_dir = .
 profiles_dir = .
