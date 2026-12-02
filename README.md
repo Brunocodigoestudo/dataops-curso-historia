@@ -363,14 +363,14 @@ dbt run                  # constrói os modelos
 
 ## Uma branch por aula
 
-Cada branch guarda o estado do projeto **ao final** da aula. Para acompanhar uma aula, comece pela branch da aula anterior.
+Cada branch guarda o projeto **como ele está no começo** da aula: o que é criado na aula, você cria junto.
 
 | Branch | Estado do projeto |
 | --- | --- |
 | `aula-01-inicio` | Scripts funcionando, sem testes e sem CI. O faturamento chega errado na reunião |
-| `aula-02-testes` | Testes com pytest, testes de dados do dbt, cobertura e a correção do faturamento |
+| `aula-02-testes` | Começa com o erro e sem testes; na aula você cria os testes (pytest e dbt) e corrige a regra |
 | `aula-03-ci-cd` | Testes da Aula 2 prontos; na aula você cria o pipeline (testes a cada push) e o `deploy.sh` (staging e produção) |
-| `aula-04-padroes` | pre-commit, template de pull request, CODEOWNERS e ADRs, incluindo a regra do faturamento |
+| `aula-04-padroes` | Pipeline da Aula 3 pronto; na aula você cria o pre-commit e o pipeline passa a conferir o padrão do código |
 | `aula-05-lideranca` | Documentação dos modelos e runbook de incidente de dados |
 | `aula-06-metricas` | Postmortem do faturamento divergente e métricas DORA |
 
